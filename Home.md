@@ -29,5 +29,3 @@ By using efficient data structures and algorithms, one can solve problems in the
 In real-time navigation systems, algorithms like Dijkstra's algorithm or A search* are used to calculate the shortest path in real-time, helping users navigate efficiently through traffic or find optimal routes.
 
 Network routing protocols, like Bellman-Ford and Floyd-Warshall, ensure the optimal path for data transmission across various routers and devices.
-
-In domains like finance or stock trading, algorithms help in analyzing and processing data streams in real time, such as for predictive analytics and anomaly detection. Efficient data structures like heaps are used in priority queues for scheduling tasks in operating systems or event-driven systems.
